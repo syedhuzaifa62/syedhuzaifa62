@@ -21,7 +21,7 @@
 <tr>
 <td width="50%" valign="top">
 
-### 🩸 [VitaFlow](https://github.com/syedhuzaifa62/VitaFlow)
+### 🩸 VitaFlow
 Life-saving blood donation network — smart donor discovery, emergency blood requests and community connectivity.
 
 `C#` `Dart / Flutter` `PostgreSQL`
