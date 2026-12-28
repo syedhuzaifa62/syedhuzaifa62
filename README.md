@@ -105,6 +105,8 @@ AI / ML: exploring machine learning and data mining · automation with n8n workf
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=syedhuzaifa62&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
 
+<img src="https://raw.githubusercontent.com/syedhuzaifa62/syedhuzaifa62/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
+
 
 </div>
 
